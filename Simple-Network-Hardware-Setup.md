@@ -14,7 +14,7 @@
 
 - Kali #1 also connected via console cable for CLI control with putty
 
-
+### kali #2 (skiff server) -> switch -> router
 
 
 
