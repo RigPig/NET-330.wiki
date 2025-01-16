@@ -14,7 +14,8 @@
 
 - Kali #1 also connected via console cable for CLI control with putty
 
-### kali #2 (skiff server) -> switch -> router
+### kali #2 (foster laptop) -> switch -> router
+<img width="1583" alt="image" src="https://github.com/user-attachments/assets/08d3e64a-ac1f-45f0-b846-12916ec348ff" />
 
 
 
