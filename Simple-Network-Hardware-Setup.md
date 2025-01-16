@@ -16,7 +16,7 @@
 
 ### kali #2 (foster laptop) -> switch -> router
 <img width="1583" alt="image" src="https://github.com/user-attachments/assets/08d3e64a-ac1f-45f0-b846-12916ec348ff" />
-
+- Kali #2 connects to second switch port 8 -> switch connects from its first port to router port FE 0/1
 
 
 ***
