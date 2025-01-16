@@ -30,3 +30,4 @@
 Putty via kali #1 -> connect to router CLI -> set both router ports 
 ![image](https://github.com/user-attachments/assets/6d6b5d7e-bf85-4d62-83f2-ab23ced2df85)
 
+
