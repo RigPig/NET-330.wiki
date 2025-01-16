@@ -9,6 +9,7 @@ Two kali desktops loaded via a thumb boot drive
 Two basic switches and a 1841 router
 
 Kali device #1 -> Switch #1 port 1 -> FE 0/0 router port
+Kali device #1 -> Router console cable connection for CLI control via putty
 
 ***
 ## Network configuration
