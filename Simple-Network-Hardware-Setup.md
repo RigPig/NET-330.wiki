@@ -21,3 +21,5 @@
 
 ***
 ## Network configuration
+### Kali #1 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f3d96ab5-2516-4a4c-a78a-ea66cdf45d51" />
