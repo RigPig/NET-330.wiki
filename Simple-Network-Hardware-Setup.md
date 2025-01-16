@@ -11,7 +11,7 @@ Two basic switches and a 1841 router
 ### kali #1 (skiff server) -> switch -> router
 <img width="1185" alt="image" src="https://github.com/user-attachments/assets/658c7b13-a639-4032-824d-bfe4cbef8a5b" />
 Kali #1 connects to switch port 8 -> switch connects from its first port to router port FE 0/0
-
+Kali #1 also connected via console cable for CLI control with putty
 
 
 
