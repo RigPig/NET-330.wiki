@@ -23,6 +23,7 @@
 ## Network configuration
 ### Kali #1 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f3d96ab5-2516-4a4c-a78a-ea66cdf45d51" />
+
 ### Kali #2
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/975e8ade-a5c7-42b3-b84b-f9814de61b3d" />
 
