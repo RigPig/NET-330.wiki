@@ -21,5 +21,8 @@ _The default gateway is the physical connection between the foster switch and th
 
 ## Skiff server
 ![{81CF639F-DD16-4872-B628-5821830151B6}](https://github.com/user-attachments/assets/747da4fa-441a-4b78-ab09-aa694de9036b)
+
 _The default gateway is the physical connection between the skiff switch and the IP of the router port it is connected to_
+
+![{A061D6BA-A78F-4DC3-81CE-716B2F8E07BD}](https://github.com/user-attachments/assets/929d555d-4fcc-4274-be82-ea8c5801989d)
 
