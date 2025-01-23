@@ -26,3 +26,9 @@ _The default gateway is the physical connection between the skiff switch and the
 
 ![{A061D6BA-A78F-4DC3-81CE-716B2F8E07BD}](https://github.com/user-attachments/assets/929d555d-4fcc-4274-be82-ea8c5801989d)
 
+
+The server and laptop can ping 
+![{EA98B79A-B34E-4D5C-A7A0-EE2EA495B0A1}](https://github.com/user-attachments/assets/c73ec1d2-7688-4360-9623-a4521154d5e1)
+![image](https://github.com/user-attachments/assets/767ca25e-54cb-4073-af39-a6ebd9d1186b)
+
+
