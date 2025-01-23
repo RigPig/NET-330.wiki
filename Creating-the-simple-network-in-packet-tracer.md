@@ -10,3 +10,11 @@
 _The default gateway is the physical connection between the foster switch and the IP of the router port it is connected to_
 
 ![{86F32611-CE9B-401B-A921-90773DBB32BD}](https://github.com/user-attachments/assets/c8e34110-4c4c-42fb-bb95-91ac26b18bbd)
+
+## CNCS router
+
+`Port connection from foster switch to router`
+![{6F1C8F35-709F-4F0C-8154-E375D74EE769}](https://github.com/user-attachments/assets/3b551c68-0afd-4708-b8e2-0342d9a6d462)
+
+`Port connection from skiff switch to router`
+![{68D7B186-E06A-4CA9-A540-626616F0AF3B}](https://github.com/user-attachments/assets/d131287f-8887-4a23-8cb4-113b5b8aaba0)
