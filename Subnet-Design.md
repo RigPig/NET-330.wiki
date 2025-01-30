@@ -16,3 +16,5 @@
 
 ![image](https://github.com/user-attachments/assets/0c2f189b-cb82-4a36-89f0-1e9a4426fb6e)
 
+- 130 (Lab1) in East-02 switch only
+- 140 (Lab2) in West-02 switch only
