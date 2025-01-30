@@ -44,3 +44,21 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 
 ![image](https://github.com/user-attachments/assets/cda3c4a0-355e-4a39-a004-b21a3b959a25)
 
+## Connect Devices
+
+- Faculty/Staff PCs to ports 4-12.
+- Student PCs to ports 13-20.
+- Lab PCs to the correct VLAN-specific ports (21-24).
+
+![image](https://github.com/user-attachments/assets/f55ebdc9-cf5b-4080-9909-14ba1cf74bdd)
+
+- Verification
+
+- `vlan brief` on switch
+![image](https://github.com/user-attachments/assets/315196c4-26d9-469a-95e0-0ce8b4f575e0)
+
+- devices should be able to ping devices on same vlan and same switch
+
+![image](https://github.com/user-attachments/assets/5b4f167e-ae7b-4c7c-b886-983902f7c44a)
+
+
