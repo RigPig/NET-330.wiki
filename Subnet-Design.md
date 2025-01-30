@@ -64,3 +64,34 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 
 ## Configure Trunking
 
+- On both Core switches (East-Core-Switch-01, West-Core-Switch-01), add VLANs to the database:
+
+![image](https://github.com/user-attachments/assets/dd83a0de-3651-4048-b553-fb94ed894780)
+
+- Configure FastEthernet 0/1 and FastEthernet 0/2 as trunk ports:
+
+![image](https://github.com/user-attachments/assets/31113703-9b70-463a-a0dc-c036f205a248)
+
+`Switch(config)# interface range fastethernet 0/1-2`
+`Switch(config-if-range)# switchport mode trunk`
+`Switch(config-if-range)# switchport trunk allowed vlan 100,110,130,140`
+`Switch(config-if-range)# exit`
+
+## Trunk Configuration on Edge Switches
+
+![image](https://github.com/user-attachments/assets/c2dd34ab-3d3d-433e-bbcb-bee093d59389)
+
+## Connect Edge Switches to Core
+
+- Cross-over cables
+
+- Edge Switch FastEthernet 0/1 to Core Switch FastEthernet 0/1 or 0/2
+
+![image](https://github.com/user-attachments/assets/d443f529-ced5-461f-ade9-ca309a78b20c)
+ 
+- Devices in the same VLAN but on different switches should now be able to ping
+
+![image](https://github.com/user-attachments/assets/302ce564-e427-4736-802b-fabf8f50e13c)
+
+## Enable Routing on East-Core-Switch 
+
