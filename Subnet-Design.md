@@ -17,7 +17,6 @@
 ![image](https://github.com/user-attachments/assets/0c2f189b-cb82-4a36-89f0-1e9a4426fb6e)
 
 - 130 (Lab1) in East-02 switch only
-![image](https://github.com/user-attachments/assets/25193c79-bac8-4099-a4e4-fcd892e714e3)
-
+![image](https://github.com/user-attachments/assets/3ec808a3-7775-49da-baa7-72d0c7785db3)
 
 - 140 (Lab2) in West-02 switch only
