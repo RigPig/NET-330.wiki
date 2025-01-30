@@ -11,8 +11,9 @@
 ## Edge Switches
 - 100 and 110 vlans to all switches
 ### Think about it:
+FacStaff and student VLAN needs routing to work together logically
+
 ![image](https://github.com/user-attachments/assets/4992bb59-da49-469d-b78d-d352f304feb7)
-FacStaff and Students need 
 > Global configuration mode
 
 > vlan naming
