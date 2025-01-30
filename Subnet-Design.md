@@ -8,3 +8,7 @@
 
 ![{F7F04CD6-3F35-4DE9-BF3F-37F8BCF3B1EB}](https://github.com/user-attachments/assets/fe06a5cd-07e9-45d7-956a-bf22e4986b5e)
 
+## Edge Switches
+- 100 and 110 vlans to all switches
+> Global configuration mode
+![image](https://github.com/user-attachments/assets/92ed4200-be91-417d-bb3e-ab49fcc65ac8)
