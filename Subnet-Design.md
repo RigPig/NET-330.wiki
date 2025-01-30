@@ -21,3 +21,7 @@
 
 - 140 (Lab2) in West-02 switch only
 ![image](https://github.com/user-attachments/assets/b8177e45-f4ed-492d-8242-88aa3c66956a)
+
+- All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
+
+- All edge switches assigned VLAN 110 (Student) on ports 13-20
