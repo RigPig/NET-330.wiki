@@ -1,3 +1,5 @@
 # Fill out a subnet table for 8 VLANS and design it in packet tracer
-- 
+
+![{6964AD86-C7B4-4F3A-BB03-5E24C4F3AC1D}](https://github.com/user-attachments/assets/e58f93b6-c804-48d0-b9e6-2415d0974d55)
+
 ![{6970A657-1B54-438F-999C-7F5BFDF5E44B}](https://github.com/user-attachments/assets/bf7754cb-74f1-4f18-b787-8ad8e75392b1)
