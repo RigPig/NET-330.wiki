@@ -11,6 +11,7 @@
 ## Edge Switches
 - 100 and 110 vlans to all switches
 > Global configuration mode
+
 > vlan naming
 
 ![image](https://github.com/user-attachments/assets/0c2f189b-cb82-4a36-89f0-1e9a4426fb6e)
