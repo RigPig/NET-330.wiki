@@ -95,3 +95,8 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 
 ## Enable Routing on East-Core-Switch 
 
+`Switch# configure terminal`
+`Switch(config)# ip routing`
+
+![image](https://github.com/user-attachments/assets/68663052-200a-45a3-9541-651368f21214)
+
