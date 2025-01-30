@@ -26,6 +26,21 @@ FacStaff and student VLAN needs routing to work together logically
 - 140 (Lab2) in West-02 switch only
 ![image](https://github.com/user-attachments/assets/b8177e45-f4ed-492d-8242-88aa3c66956a)
 
-- All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
+1.2 
+- Assign VLANs to Switch Ports
+Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 
-- All edge switches assigned VLAN 110 (Student) on ports 13-20
+![image](https://github.com/user-attachments/assets/f012b943-0438-4564-9ae5-6a03a43722cb)
+
+- Assign VLAN 110 (Student) to ports 13-20 on all Edge switches
+
+![image](https://github.com/user-attachments/assets/495a36ef-478d-4def-b10d-71c44714cba4)
+
+- On East-Edge-02, assign VLAN 130 (Lab1) to ports 21-24:
+
+![image](https://github.com/user-attachments/assets/ceaa7cbe-6cd9-416a-90fd-d7fbf2ab10c1)
+
+- On West-Edge-02, assign VLAN 140 (Lab2) to ports 21-24:
+
+![image](https://github.com/user-attachments/assets/cda3c4a0-355e-4a39-a004-b21a3b959a25)
+
