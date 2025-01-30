@@ -98,5 +98,26 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 `Switch# configure terminal`
 `Switch(config)# ip routing`
 
+- Configure VLAN interfaces with router addresses from the table:
+
 ![image](https://github.com/user-attachments/assets/68663052-200a-45a3-9541-651368f21214)
 
+- Devices in different VLANs on the same switch should now be able to ping.
+
+![image](https://github.com/user-attachments/assets/3651785e-e505-40f7-aa5e-148a1d497231)
+
+## Configure East-West Core Trunk
+
+- On East-Core-Switch-01 and West-Core-Switch-01, configure GigabitEthernet 0/1 as a trunk port:
+
+`Switch(config)# interface gigabitethernet 0/1`
+`Switch(config-if)# switchport mode trunk`
+`Switch(config-if)# switchport trunk allowed vlan 100,110,130,140`
+`Switch(config-if)# exit`
+
+- Copper Cross-Over cable to connect GigabitEthernet 0/1 between the Core switches 
+
+## All devices on the same VLAN across different switches should now be able to ping, devices in different VLANs should also be able to ping due to routing.
+
+- PACKET TRACER CRASHED RIGHT AT THIS POINT so I can't screenshot to verify these but I DID PING BETWEEN THEM ALL 😀 
+- I am glad it crashed and I lost all my progress right when I finished with the setup. Glass half full.
