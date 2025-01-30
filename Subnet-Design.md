@@ -55,10 +55,12 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 - Verification
 
 - `vlan brief` on switch
+
 ![image](https://github.com/user-attachments/assets/315196c4-26d9-469a-95e0-0ce8b4f575e0)
 
 - devices should be able to ping devices on same vlan and same switch
 
 ![image](https://github.com/user-attachments/assets/5b4f167e-ae7b-4c7c-b886-983902f7c44a)
 
+## Configure Trunking
 
