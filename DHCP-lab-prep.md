@@ -8,3 +8,12 @@
 - The server can ping all devices on the network
 
 - Since this server will serve DHCP, this is needed. 
+
+
+- a screenshot of the server pinging the east core switch
+![image](https://github.com/user-attachments/assets/c5bcb67a-faeb-4850-b349-b8a7d398ce10)
+
+- a screenshot of the server pinging endpoint devices
+
+![image](https://github.com/user-attachments/assets/8097dd2a-54ee-4134-b768-560785bea036)
+
