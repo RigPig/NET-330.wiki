@@ -16,4 +16,14 @@ The fourth packet is my client formally asked for the IP info the server sent in
 
 ![image](https://github.com/user-attachments/assets/e52783f1-e910-46f0-ba54-811b2b5e5533)
 
-The last packet, DHCP ACK, and 
+The last packet, DHCP ACK, is from another interface very close to my default gateway. It originates from the DHCP server, though, and is the server accepting my request for the lease it sent me in the offer. 
+
+-Note the source address being within the same network as my default gateway, but that IP itself is unreachable by me after the exchange. 
+
+![image](https://github.com/user-attachments/assets/27b7a2e9-dea8-4f85-94fe-1e9426887bdc)
+
+
+![image](https://github.com/user-attachments/assets/02244b4a-d5a7-4234-9ce9-1bee1ff350af)
+
+
+
