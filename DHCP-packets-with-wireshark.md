@@ -6,3 +6,6 @@ We observe 6 packets. The first being `ipconfig /release`, the release of my cur
 
 ![image](https://github.com/user-attachments/assets/9a88177b-6979-4090-8791-69c17d04f844)
 
+The second packet, a DHCP discover, is my device broadcast to anyone who will listen, so I can be directed to a DHCP server and be given an IP.
+
+The third packet, a DHCP offer,
