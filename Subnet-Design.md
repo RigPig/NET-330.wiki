@@ -73,8 +73,11 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 ![image](https://github.com/user-attachments/assets/31113703-9b70-463a-a0dc-c036f205a248)
 
 `Switch(config)# interface range fastethernet 0/1-2`
+
 `Switch(config-if-range)# switchport mode trunk`
+
 `Switch(config-if-range)# switchport trunk allowed vlan 100,110,130,140`
+
 `Switch(config-if-range)# exit`
 
 ## Trunk Configuration on Edge Switches
@@ -96,6 +99,7 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 ## Enable Routing on East-Core-Switch 
 
 `Switch# configure terminal`
+
 `Switch(config)# ip routing`
 
 - Configure VLAN interfaces with router addresses from the table:
@@ -111,8 +115,11 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 - On East-Core-Switch-01 and West-Core-Switch-01, configure GigabitEthernet 0/1 as a trunk port:
 
 `Switch(config)# interface gigabitethernet 0/1`
+
 `Switch(config-if)# switchport mode trunk`
+
 `Switch(config-if)# switchport trunk allowed vlan 100,110,130,140`
+
 `Switch(config-if)# exit`
 
 - Copper Cross-Over cable to connect GigabitEthernet 0/1 between the Core switches 
