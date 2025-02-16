@@ -11,7 +11,7 @@
 2. Create Vlans
 
 `vlan 100
-name West_Clinic
+name West_Clinic`
 
 vlan 110
 name West_Admin
