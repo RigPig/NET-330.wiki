@@ -44,5 +44,6 @@ name East_Admin`
 
 - East MLS default gateways for its two vlans
 
-![image](https://github.com/user-attachments/assets/98facaab-95e9-49c6-ae59-5f9c1ac9483a)
+![image](https://github.com/user-attachments/assets/f4c94665-7ec6-419e-a4a5-31756ff1229b)
+
 
