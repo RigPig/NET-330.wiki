@@ -52,4 +52,13 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/332ebbb7-8a88-467a-9081-87301e2444c9)
 
+## Configure Edge Switches 
+
+- Define the appropriate vlans
+
+- Repeat for all switches
+
+![image](https://github.com/user-attachments/assets/24d20b7a-f72f-424c-93b7-2eb41d2d7184)
+
+
 
