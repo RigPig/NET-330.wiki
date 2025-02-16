@@ -46,4 +46,10 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/f4c94665-7ec6-419e-a4a5-31756ff1229b)
 
+4. Configure Trunk Ports to Edge Switches
+
+- On each MLS:
+
+![image](https://github.com/user-attachments/assets/aa172fac-5240-4143-8d11-017f80d3605e)
+
 
