@@ -62,6 +62,8 @@ name East_Admin`
 
 - Assign VLANs to Access Ports 
 
+> example for North-West-Wing-SW access ports for vlan 100
+
 ![image](https://github.com/user-attachments/assets/3268f0ec-6b5b-4b35-86bc-37b45fe0894b)
 
 
