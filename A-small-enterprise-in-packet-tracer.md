@@ -70,4 +70,9 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/d7ee619a-c656-4bef-92a0-a792042c054b)
 
+- Assign the trunk port to the MLS
+
+![image](https://github.com/user-attachments/assets/d66b13d6-f6c4-441a-af8f-c72adc56ea73)
+
+
 
