@@ -12,14 +12,19 @@
 
 `vlan 100
 name West_Clinic
+
 vlan 110
 name West_Admin
+
 vlan 200
 name Central_Clinic
+
 vlan 210
 name Central_Admin
+
 vlan 300
 name East_Clinic
+
 vlan 310
 name East_Admin
 `
