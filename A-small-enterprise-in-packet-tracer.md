@@ -14,7 +14,6 @@
 
 ![image](https://github.com/user-attachments/assets/292f89bd-5216-4dea-aa2e-d347f01a5eb7)
 
-
 `vlan 100
 name West_Clinic`
 
@@ -32,3 +31,18 @@ name East_Clinic`
 
 `vlan 310
 name East_Admin`
+
+3. Configure VLAN Interfaces
+
+- West MLS default gateways for its two vlans
+
+![image](https://github.com/user-attachments/assets/4fb8bed6-4da7-454f-9abc-867e3ae967b0)
+
+- Central MLS default gateways for its two vlans
+
+![image](https://github.com/user-attachments/assets/f26b1bad-b2ec-4646-96b2-d76aaddf9def)
+
+- East MLS default gateways for its two vlans
+
+![image](https://github.com/user-attachments/assets/98facaab-95e9-49c6-ae59-5f9c1ac9483a)
+
