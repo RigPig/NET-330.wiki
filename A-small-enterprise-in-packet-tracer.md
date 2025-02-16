@@ -66,5 +66,8 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/3268f0ec-6b5b-4b35-86bc-37b45fe0894b)
 
+> example for North-West-Wing-SW access ports for vlan 110
+
+![image](https://github.com/user-attachments/assets/d7ee619a-c656-4bef-92a0-a792042c054b)
 
 
