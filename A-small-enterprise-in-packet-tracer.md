@@ -60,5 +60,9 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/24d20b7a-f72f-424c-93b7-2eb41d2d7184)
 
+- Assign VLANs to Access Ports 
+
+![image](https://github.com/user-attachments/assets/3268f0ec-6b5b-4b35-86bc-37b45fe0894b)
+
 
 
