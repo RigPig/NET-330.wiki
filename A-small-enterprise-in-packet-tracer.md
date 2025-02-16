@@ -3,3 +3,23 @@
 ![image](https://github.com/user-attachments/assets/20641e2a-c209-455c-9569-ba6efdd806ef)
 
 ## Configure Multi-Layer Switches
+
+1. Enable routing on each MLS
+
+![image](https://github.com/user-attachments/assets/520c58de-98cf-4053-b745-ea8daf22a73d)
+
+2. Create Vlans
+
+`vlan 100
+name West_Clinic
+vlan 110
+name West_Admin
+vlan 200
+name Central_Clinic
+vlan 210
+name Central_Admin
+vlan 300
+name East_Clinic
+vlan 310
+name East_Admin
+`
