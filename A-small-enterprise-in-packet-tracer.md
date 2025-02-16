@@ -10,21 +10,25 @@
 
 2. Create Vlans
 
+- Only two vlans need to be configured on each MLS
+
+![image](https://github.com/user-attachments/assets/292f89bd-5216-4dea-aa2e-d347f01a5eb7)
+
+
 `vlan 100
 name West_Clinic`
 
-vlan 110
-name West_Admin
+`vlan 110
+name West_Admin`
 
-vlan 200
-name Central_Clinic
+`vlan 200
+name Central_Clinic`
 
-vlan 210
-name Central_Admin
+`vlan 210
+name Central_Admin`
 
-vlan 300
-name East_Clinic
+`vlan 300
+name East_Clinic`
 
-vlan 310
-name East_Admin
-`
+`vlan 310
+name East_Admin`
