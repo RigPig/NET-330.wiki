@@ -74,7 +74,33 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/d66b13d6-f6c4-441a-af8f-c72adc56ea73)
 
-- Configure PCs and their associated ports
+## Configure PCs
+
+- Their default gateways is the VLAN IP configured on the MLS switch 
+
+![image](https://github.com/user-attachments/assets/d0579c74-5e2b-4c5f-bd89-cbd5e772225c)
+
+- An IP within the VLAN scope
+
+![image](https://github.com/user-attachments/assets/1a30523e-3ed7-41f1-9481-13cd6ee7e255)
+
+- attached to an access port on the switch 
+
+## Troubleshooting
+
+- Hospital West devices can ping each other and are all setup, but the other two vlans can not
+
+- Useful commands for me were:
+
+`show ip interface brief` to check if VLAN interfaces were up
+
+`show interfaces trunk` to check if trunk lines were carrying VLANs correctly
+
+`show vlan brief` to check if PCs were assigned to correct VLANs
+
+`show running-config | include ip routing` to check if routing was enabled. This one was the key for me, because I saw that I did not have IP routing configured on 2 / 3 MLS switches
+
+
 
 
 
