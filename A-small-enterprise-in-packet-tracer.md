@@ -74,6 +74,8 @@ name East_Admin`
 
 ![image](https://github.com/user-attachments/assets/d66b13d6-f6c4-441a-af8f-c72adc56ea73)
 
-- Configure the 
+- Configure PCs and their associated ports
+
+
 
 
