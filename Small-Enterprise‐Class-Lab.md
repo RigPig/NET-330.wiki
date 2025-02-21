@@ -2,7 +2,7 @@
 
 **Subnet table**
 
-![image](https://github.com/user-attachments/assets/bd47e8a0-227e-45a7-95a9-3ef44a33d019)
+![image](https://github.com/user-attachments/assets/41f98028-6af1-4b03-8754-7bcc186507f7)
 
 Packet Tracer Workspace
 
@@ -19,6 +19,8 @@ Packet Tracer Workspace
 * Add VLANs to Router
 
 ![image](https://github.com/user-attachments/assets/8424a72e-61ca-41c0-959b-7442c80cf642)
+
+* Add IP addresses to VLAN interfaces
 
 
 
