@@ -6,9 +6,18 @@
 
 Packet Tracer Workspace
 
-![image](https://github.com/user-attachments/assets/374d326e-7c2e-4483-af66-cc990f0d1b25)
+![image](https://github.com/user-attachments/assets/876bb712-1a34-4a9f-ad69-90d5264c62eb)
 
 # Build
 
 **Configure Hospital Router**
+
+* Enable Routing
+
+![image](https://github.com/user-attachments/assets/ce2e245d-5c93-45d3-8406-af219252a7c6)
+
+* Add VLANs to Router
+
+
+
 
