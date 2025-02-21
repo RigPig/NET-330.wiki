@@ -74,5 +74,10 @@ Packet Tracer Workspace
 
 **Configure Clients in North Wing Edge**
 
+- Problem, the 3560 router only has 2 GB ethernet ports
+
+- I will connect it to the Data Center Core, and then extend connectivity using VLAN trunking.
+
+
 
 
