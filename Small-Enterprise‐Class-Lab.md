@@ -72,7 +72,14 @@ Packet Tracer Workspace
 
 ![image](https://github.com/user-attachments/assets/cd591c1a-0d7a-4a53-b334-60e62eb1152d)
 
-**Configure Clients in North Wing Edge**
+**Configure Clients in Edge Layer Switches**
+
+- attach the PCs to their specific vlan ports on the switch
+
+![image](https://github.com/user-attachments/assets/6392a097-f2ff-4c06-89c8-a23988ec727c)
+
+- trunk the edge switch to the core switch
+
 
 
 
