@@ -18,7 +18,9 @@ Packet Tracer Workspace
 
 * Add VLANs to Router
 
-![image](https://github.com/user-attachments/assets/6cfafc8f-80b9-4fe4-9a9e-1be4c5d7f928)
+![image](https://github.com/user-attachments/assets/8424a72e-61ca-41c0-959b-7442c80cf642)
+
+
 
 
 
