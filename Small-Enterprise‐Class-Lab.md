@@ -42,5 +42,14 @@ Packet Tracer Workspace
 
 **Configure North Wing Edge Switch (can copy to South later)**
 
-- Assign Ports to VLANs 
+- Assign 6 ports to Clinic
+
+- Assign 4 ports to Visitor
+
+- Assign 6 ports to Office
+
+- Configure trunk port to connect core switch
+
+![image](https://github.com/user-attachments/assets/87338466-5c9b-4b04-876f-fe7fb5c96f50)
+
 
