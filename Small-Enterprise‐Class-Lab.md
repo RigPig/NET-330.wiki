@@ -52,4 +52,27 @@ Packet Tracer Workspace
 
 ![image](https://github.com/user-attachments/assets/87338466-5c9b-4b04-876f-fe7fb5c96f50)
 
+**Configure Data-Center-Core Switch**
+
+![image](https://github.com/user-attachments/assets/e4fab82a-ab57-424f-afd8-c55af2069d58)
+
+**Configure DHCP Server**
+
+- Set Static IP Address for DHCP Server
+
+![image](https://github.com/user-attachments/assets/f516621a-e17a-4299-8854-6dfccf31666f)
+
+![image](https://github.com/user-attachments/assets/fac083ec-5703-472d-980e-1c3f8783d910)
+
+- Create DHCP Pools
+
+![image](https://github.com/user-attachments/assets/546da20c-90f8-4666-a647-0270305a91af)
+
+- Enable DHCP Helper on Router
+
+![image](https://github.com/user-attachments/assets/cd591c1a-0d7a-4a53-b334-60e62eb1152d)
+
+**Configure Clients in North Wing Edge**
+
+
 
