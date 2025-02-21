@@ -22,7 +22,13 @@ Packet Tracer Workspace
 
 * Add IP addresses to VLAN interfaces
 
+![image](https://github.com/user-attachments/assets/f1d49e82-8d3e-4c7d-94b8-76b06c178d70)
 
+* Configure trunk ports to connect router and edge switch
 
+![image](https://github.com/user-attachments/assets/8fe3d86d-7999-4de9-b9b7-539c6da291de)
 
+**Configure North-Core Switch (can copy to South Later)**
+
+* add VLANS
 
