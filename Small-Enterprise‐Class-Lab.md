@@ -2,7 +2,7 @@
 
 **Subnet table**
 
-![image](https://github.com/user-attachments/assets/41f98028-6af1-4b03-8754-7bcc186507f7)
+![image](https://github.com/user-attachments/assets/be95cf70-0399-4617-a1f8-1dddc837bb52)
 
 Packet Tracer Workspace
 
