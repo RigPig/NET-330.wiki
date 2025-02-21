@@ -38,6 +38,8 @@ Packet Tracer Workspace
 
 ![image](https://github.com/user-attachments/assets/544f0886-7bdc-4639-81a7-b1e4720ba7bb)
 
+![image](https://github.com/user-attachments/assets/3a7919ee-a424-4ea5-9aeb-9357ab7bdb82)
+
 **Configure North Wing Edge Switch (can copy to South later)**
 
 - Assign Ports to VLANs 
