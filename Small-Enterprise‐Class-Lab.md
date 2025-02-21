@@ -26,9 +26,19 @@ Packet Tracer Workspace
 
 * Configure trunk ports to connect router and edge switch
 
-![image](https://github.com/user-attachments/assets/8fe3d86d-7999-4de9-b9b7-539c6da291de)
+![image](https://github.com/user-attachments/assets/6a7cb036-5048-4791-ab6e-e8ef0aa97d15)
 
 **Configure North-Core Switch (can copy to South Later)**
 
-* add VLANS
+* Add VLANS
+
+![image](https://github.com/user-attachments/assets/f3e388da-3133-48b6-bd4a-d01e42e8df0c)
+
+- Configure Trunk Port to Router
+
+![image](https://github.com/user-attachments/assets/544f0886-7bdc-4639-81a7-b1e4720ba7bb)
+
+**Configure North Wing Edge Switch (can copy to South later)**
+
+- Assign Ports to VLANs 
 
