@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/701b309a-81ee-4afa-baee-28ad06ef3fa4)
 
 ## Hardware and physical setup
-![IMG_0484](https://github.com/user-attachments/assets/08c070f2-062e-488f-bba6-52e9a140b3a5)
+<img width="705" height="647" alt="{3BAF251C-BBA6-4F7C-AE16-FB85B83C97ED}" src="https://github.com/user-attachments/assets/d556cd59-260a-45fa-91f3-d3f065529e3f" />
 - Two kali desktops loaded via a thumb boot drive
 
 ![IMG_0482](https://github.com/user-attachments/assets/322e4582-26b5-4f5d-82b6-eb2f46e2e12b)
