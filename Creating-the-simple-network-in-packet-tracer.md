@@ -32,7 +32,7 @@ The server and laptop can ping
 ![image](https://github.com/user-attachments/assets/767ca25e-54cb-4073-af39-a6ebd9d1186b)
 
 
-An HTTP packet from the laptop to the server
+An HTTP packet sent from the laptop to the server
 ![{89837996-0593-4502-95F9-A1C9294FFABA}](https://github.com/user-attachments/assets/0fd1c5ea-5091-4441-b84a-a142a9d86b4a)
 
 
