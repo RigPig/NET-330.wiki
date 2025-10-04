@@ -127,4 +127,3 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 ## All devices on the same VLAN across different switches should now be able to ping, devices in different VLANs should also be able to ping due to routing.
 
 - PACKET TRACER CRASHED RIGHT AT THIS POINT so I can't screenshot to verify these but I DID PING BETWEEN THEM ALL 😀 
-- I am glad it crashed and I lost all my progress right when I finished with the setup. Glass half full.
