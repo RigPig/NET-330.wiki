@@ -125,4 +125,6 @@ Assign VLAN 100 (FacStaff) to ports 4-12 on all Edge switches
 - Copper Cross-Over cable to connect GigabitEthernet 0/1 between the Core switches 
 
 ## All devices on the same VLAN across different switches should now be able to ping, devices in different VLANs should also be able to ping due to routing.
-<img width="2026" height="1163" alt="image" src="https://github.com/user-attachments/assets/3d18986f-fbcd-4210-b7e7-d9f60e44841f" />
+
+<img width="1268" height="725" alt="Untitled" src="https://github.com/user-attachments/assets/90a60032-c10e-4c59-9754-7c9231d655ca" />
+
