@@ -98,7 +98,7 @@ name East_Admin`
 
 `show vlan brief` to check if PCs were assigned to correct VLANs
 
-`show running-config | include ip routing` to check if routing was enabled. This one was the key for me, because I saw that I did not have IP routing configured on 2 / 3 MLS switches
+`show running-config | include ip routing` to check if routing was enabled. This was the key for me, because I saw that I did not have IP routing configured on 2 / 3 MLS switches
 
 
 
