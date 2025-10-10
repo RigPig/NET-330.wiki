@@ -2,7 +2,7 @@
 
 -DHCP in the services tab
 
-- We outline the gateway (in this scenario its the VLANs interface)
+- We outline the gateway (in this scenario it is the VLANs interface)
 - We outline the start IP for the DHCP leases and the subnet mask, number of users
 -Can provide a DNS server if you want
 
