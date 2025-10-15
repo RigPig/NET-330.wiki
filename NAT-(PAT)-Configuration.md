@@ -14,3 +14,18 @@ Router1: Acts as the NAT device
 Router2: Represents the external (public/internet) router
 
 <img width="1102" height="672" alt="image" src="https://github.com/user-attachments/assets/07507a84-fc1c-40eb-9e68-85e193b28721" />
+
+1. Interfaces
+
+`interface fa0/0
+ ip address 192.168.0.1 255.255.255.0
+ ip nat inside
+ no shutdown
+
+interface s0/0/0
+ ip address 30.0.0.1 255.0.0.0
+ ip nat outside
+ no shutdown
+`
+
+
