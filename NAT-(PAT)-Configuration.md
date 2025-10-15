@@ -17,15 +17,14 @@ Router2: Represents the external (public/internet) router
 
 1. Interfaces
 
-`interface fa0/0
- ip address 192.168.0.1 255.255.255.0
- ip nat inside
- no shutdown
+`interface fa0/0`
+ `ip address 192.168.0.1 255.255.255.0`
+`ip nat inside`
+ `no shutdown`
 
-interface s0/0/0
- ip address 30.0.0.1 255.0.0.0
- ip nat outside
- no shutdown
-`
+`interface s0/0/0`
+ `ip address 30.0.0.1 255.0.0.0`
+ `ip nat outside`
+ `no shutdown`
 
 
