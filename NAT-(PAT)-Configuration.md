@@ -58,3 +58,10 @@ _which private addresses can use the configured public addresses?_
 _linking the access list with the pool_
 
 `ip nat inside source list 1 pool test overload`
+
+
+***
+
+IP NAT Table 
+
+<img width="839" height="179" alt="image" src="https://github.com/user-attachments/assets/5efa057f-66c9-4d5d-9f41-a5ca94891b7d" />
