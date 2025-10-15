@@ -38,3 +38,11 @@ r1:
 2. Default Route
 
 _Router1 sends unknown traffic toward Router2_
+
+`ip route 0.0.0.0 0.0.0.0 30.0.0.2`
+
+3. Define inside and outside NAT interfaces, set NAT pool
+
+<img width="455" height="190" alt="image" src="https://github.com/user-attachments/assets/58625f8f-5ff4-4aff-b766-b83546bb8151" />
+
+
