@@ -45,4 +45,16 @@ _Router1 sends unknown traffic toward Router2_
 
 <img width="455" height="190" alt="image" src="https://github.com/user-attachments/assets/58625f8f-5ff4-4aff-b766-b83546bb8151" />
 
+`ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
+4. Create access list
+
+_which private addresses can use the configured public addresses?_
+
+`access-list 1 permit 192.168.0.0 0.0.0.255`
+
+5. Enable PAT
+
+_linking the access list with the pool_
+
+`ip nat inside source list 1 pool test overload`
