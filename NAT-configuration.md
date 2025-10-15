@@ -4,8 +4,9 @@ Network Diagram: We want 10.0.0.2 to be accessible as 50.0.0.1 from 30.0.0.2
 
 ## R1 interfaces
 
-<img width="2111" height="1251" alt="image" src="https://github.com/user-attachments/assets/271cac0e-f0c7-4d49-8051-573188f6873f" />
+<img width="1091" height="1057" alt="image" src="https://github.com/user-attachments/assets/3021992d-3018-4344-a771-088e0bbcc7cc" />
+
+
 
 ## R0 interfaces 
 
-<img width="2173" height="1298" alt="image" src="https://github.com/user-attachments/assets/06255c54-ecac-45e0-b198-4d9aa6d2af59" />
