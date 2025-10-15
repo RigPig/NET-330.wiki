@@ -29,5 +29,11 @@ There is no route for the PCs connected to the switch to get to 10.0.0.2
 
 .2 is the "outside" nat config, .1 is the "inside"
 
+- Now I set the rule 
 
+`R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
 
+PC's connected to the switch can now access the public IP of my server
+
+<img width="1112" height="1086" alt="image" src="https://github.com/user-attachments/assets/3f19a9f1-7476-4117-b7ac-a3fee913627c" />
+ 
