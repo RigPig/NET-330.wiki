@@ -17,6 +17,7 @@ Router2: Represents the external (public/internet) router
 
 1. Interfaces
 
+r1:
 `interface fa0/0`
 
  `ip address 192.168.0.1 255.255.255.0`
