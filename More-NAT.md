@@ -6,3 +6,7 @@ After setting interfaces, I set the inside and outside NAT
 - Set default route 
 
 <img width="1013" height="562" alt="defaultroute" src="https://github.com/user-attachments/assets/d62c2d4e-805e-4b6c-b2a7-3118935eb9bf" />
+
+- set NAT pool so all private IPs use this shared public IP
+
+<img width="1055" height="585" alt="natpool" src="https://github.com/user-attachments/assets/27872708-e684-417e-9e0f-90e676321571" />
