@@ -10,3 +10,7 @@ After setting interfaces, I set the inside and outside NAT
 - set NAT pool so all private IPs use this shared public IP
 
 <img width="1055" height="585" alt="natpool" src="https://github.com/user-attachments/assets/27872708-e684-417e-9e0f-90e676321571" />
+
+- set NAT access list so these two subnets can access 
+
+<img width="1033" height="587" alt="accesslist" src="https://github.com/user-attachments/assets/f30f3eab-964b-479b-ac79-d5dc06dbbe9b" />
