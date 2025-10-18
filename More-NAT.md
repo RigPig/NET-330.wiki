@@ -13,11 +13,9 @@ After setting interfaces, I set the inside and outside NAT
 
 **Mistake: used an invalid public IP**
 
-<img width="2065" height="1173" alt="image" src="https://github.com/user-attachments/assets/7ce3a142-a3e8-45d2-b8b7-5f5f0d0f9696" />
-
 I originally did not use a public IP available to the champlain public network.
 
-`ip nat pool telecom 30.0.0.2 30.0.0.2 netmask 255.255.255.0`
+`ip nat pool telecom 30.0.0.2 30.0.0.2 netmask 255.255.255.0` - 30.0.0.2 as the shared public IP
 
 - set NAT access list so these two subnets can access 
 
