@@ -37,3 +37,6 @@ PC's connected to the switch can now access the public IP of my server
 
 <img width="1112" height="1086" alt="image" src="https://github.com/user-attachments/assets/3f19a9f1-7476-4117-b7ac-a3fee913627c" />
  
+
+
+
