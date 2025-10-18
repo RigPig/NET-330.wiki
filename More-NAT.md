@@ -20,3 +20,9 @@ I originally did not use a public IP available to the champlain public network.
 - set NAT access list so these two subnets can access 
 
 <img width="1033" height="587" alt="accesslist" src="https://github.com/user-attachments/assets/f30f3eab-964b-479b-ac79-d5dc06dbbe9b" />
+
+- Set burlington telecom server default gateway 
+
+<img width="1075" height="581" alt="gateway" src="https://github.com/user-attachments/assets/f8a19d88-6680-481d-ab89-b6908f81f850" />
+
+
