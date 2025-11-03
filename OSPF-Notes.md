@@ -12,3 +12,8 @@ Take the above network example in packet tracer. I have assigned IPs and inputte
 
 - This command starts the OSPF configuration on a router. The number at the end is the process ID, it can be any number.
 
+2. Tell OSPF Which Networks to Advertise
+
+`network <network_address> <wildcard_mask> area <area_number>`
+For example:
+`network 10.18.1.20 0.0.0.3 area 0`
