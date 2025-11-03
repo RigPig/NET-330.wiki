@@ -2,6 +2,9 @@
 
 Take the above network example in packet tracer. I have assigned IPs and inputted the necessary commands into the router CLIs for OSPF routing to work. I shall break down the commands and concepts should I need to look at them later.
 
-* Enable OSPF routing process 
+1.  Enable OSPF routing process 
 
 `router ospf 1`
+
+- This command starts the OSPF configuration on a router. The number at the end is the process ID, it can be any number.
+
